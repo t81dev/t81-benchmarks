@@ -3,12 +3,13 @@ digital-archaeology	Python	main	A map of computing's unrealized possibilities—
 duotronic-computing	C++	main	Interpretive and contextual material exploring duotronic computing and the Ternary Logic Unit (TLU). This repository is non-normative and depends on the formal specification at t81dev/duotroic-whitepaper.	https://github.com/t81dev/duotronic-computing
 duotronic-thesis		main		https://github.com/t81dev/duotronic-thesis
 duotronic-whitepaper		main	A formal proposal and reference semantics for a ternary logic coprocessor that augments binary systems.	https://github.com/t81dev/duotronic-whitepaper
+Hanoi	C	main	Precursor Design	https://github.com/t81dev/Hanoi
 llama.cpp	C++	master	LLM inference in C/C++	https://github.com/t81dev/llama.cpp
 t81-benchmarks	Shell	main	Rigorous comparisons: inference speed/memory/accuracy of T3_K vs Q4/Q5, simulated energy, crypto throughput, etc.	https://github.com/t81dev/t81-benchmarks
 t81-constraints		main	Epistemic constraints, assumptions, and failure boundaries governing the t81dev research ecosystem.	https://github.com/t81dev/t81-constraints
 t81-docs	Shell	main	Central hub with architecture overviews, installation guides, API references, visual explainers of balanced ternary, migration paths from binary, and a unified "getting started" for the whole stack.	https://github.com/t81dev/t81-docs
 t81-examples	Shell	main	Curated demo	https://github.com/t81dev/t81-examples
-t81-foundation	C++	main	T81 is the first operating system built for governed, deterministic AI inference — ternary weights, bit-exact reproducibility, pre-side-effect policy enforcement, and immutable content-addressed storage.	https://github.com/t81dev/t81-foundation
+t81-foundation	C++	main	Can alternative state representations and transition dynamics—including deterministic, stochastic, and hybrid systems—support computational architectures with capabilities or efficiency advantages not obtained as effectively through conventional instruction-oriented execution?	https://github.com/t81dev/t81-foundation
 t81-hardware	SystemVerilog	main	Verilog/VHDL simulations, testbenches, FPGA targeting scripts, or even a software emulator of the ternary co-processor.	https://github.com/t81dev/t81-hardware
 t81-lang	C++	main	T81Lang: the deterministic, balanced-ternary domain-specific language for the T81 ecosystem. Compiles to TISC IR and bytecode for HanoiVM execution with Axion safety guarantees.	https://github.com/t81dev/t81-lang
 t81-python	Python	main	High-level Python package on PyPI with clean APIs, type hints, and integration examples (e.g., with Hugging Face or llama.cpp Python bindings).	https://github.com/t81dev/t81-python
@@ -25,3 +26,4 @@ ternary_gcc_plugin	C	main	Enable C/C++ to express balanced-ternary operations, l
 trinity	C	main	T81 Cipher Suite — REFC • AECS • RTPE • TRTSC Four post-binary encryption algorithms operating directly in balanced ternary. The future is not AES-256. The future is Time-Reversed Ternary.	https://github.com/t81dev/trinity
 trinity-decrypt	C	main		https://github.com/t81dev/trinity-decrypt
 trinity-pow	C	main	A recursive, entropy-pruned, balanced-ternary mining algorithm that finds sequences whose SHA-256 hash has leading zero bytes and whose trit distribution is maximally random.	https://github.com/t81dev/trinity-pow
+uss-enterprise-x	Python	main		https://github.com/t81dev/uss-enterprise-x
